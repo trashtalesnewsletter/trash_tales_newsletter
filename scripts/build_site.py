@@ -283,6 +283,17 @@ WORKOUT_PROGRESS_CONFIG = {
             "represents reps or logged time. Bodyweight sets appear on the BW baseline."
         ),
     },
+    "103": {
+        "dates": {dt.date(2026, 11, 26)},
+        "metric": "average_load",
+        "exercise_scope": "through_cutoff",
+        "chart_type": "dotplot",
+        "description": (
+            "The dot plots below show every exercise logged through 11/26/2026; later dates "
+            "are excluded. The x-axis is time, the y-axis is logged weight, and dot size "
+            "represents reps or logged time. Bodyweight sets appear on the BW baseline."
+        ),
+    },
 }
 WORKOUT_XLSX_NS = {
     "main": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
@@ -377,6 +388,7 @@ INLINE_LINKS = [
 BARE_LINKS = [
     "https://www.youtube.com/watch?v=aMX-fllnmM8",
     "https://docs.google.com/forms/d/e/1FAIpQLSfny9xJFUtUiKmL4h8DQ8VQKB2Byatjyq8tV1l8-2s4Sv7HOQ/viewform?usp=preview",
+    "https://drive.google.com/file/d/1ebShQKgA4rH6Eh3BplCZMcfWTZWOYvwq/view?usp=sharing",
 ]
 
 
